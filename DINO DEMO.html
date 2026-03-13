@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dino's Tomato Pie</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Inter',sans-serif;
+background:#0b0b0b;
+color:white;
+}
+
+/* NAVBAR */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 80px;
+position:absolute;
+width:100%;
+z-index:10;
+}
+
+.logo{
+font-family:'Playfair Display',serif;
+font-size:28px;
+letter-spacing:3px;
+}
+
+nav a{
+margin-left:35px;
+text-decoration:none;
+color:white;
+font-size:14px;
+opacity:0.8;
+transition:0.3s;
+}
+
+nav a:hover{
+opacity:1;
+}
+
+/* HERO SECTION */
+
+.hero{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.7)),
+url("https://images.unsplash.com/photo-1548365328-5c6db3224b21");
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-family:'Playfair Display',serif;
+font-size:70px;
+letter-spacing:4px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:18px;
+opacity:0.9;
+max-width:500px;
+margin:auto;
+}
+
+.hero button{
+margin-top:35px;
+padding:14px 40px;
+border:1px solid white;
+background:transparent;
+color:white;
+font-size:14px;
+letter-spacing:1px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.hero button:hover{
+background:white;
+color:black;
+}
+
+/* ABOUT SECTION */
+
+.about{
+padding:100px 15%;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+background:#111;
+}
+
+.about img{
+width:100%;
+border-radius:8px;
+}
+
+.about h2{
+font-family:'Playfair Display',serif;
+font-size:40px;
+margin-bottom:20px;
+}
+
+.about p{
+line-height:1.7;
+opacity:0.85;
+}
+
+/* MENU PREVIEW */
+
+.menu-preview{
+padding:100px 20%;
+text-align:center;
+}
+
+.menu-preview h2{
+font-family:'Playfair Display',serif;
+font-size:40px;
+margin-bottom:40px;
+}
+
+.menu-item{
+display:flex;
+justify-content:space-between;
+border-bottom:1px solid #333;
+padding:15px 0;
+transition:0.3s;
+}
+
+.menu-item:hover{
+color:#d4af37;
+transform:translateX(6px);
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:60px 20px;
+background:black;
+font-size:14px;
+opacity:0.7;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">DINO'S</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">Menu</a>
+<a href="#">Chef</a>
+<a href="#">Reservations</a>
+<a href="#">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div>
+
+<h1>Dino's Tomato Pie</h1>
+
+<p>
+Yes, it's just pizza.  
+No, you've definitely never had it like this.
+</p>
+
+<button onclick="reserve()">Reserve a Table</button>
+
+</div>
+
+</section>
+
+<section class="about">
+
+<img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65">
+
+<div>
+
+<h2>The Story</h2>
+
+<p>
+Chef Dino learned pizza the hard way:  
+burning dough, yelling in Italian kitchens, and refusing to accept mediocre cheese.
+</p>
+
+<br>
+
+<p>
+Now we serve pizza the way it was meant to be eaten — slowly,
+with good wine, good friends, and absolutely no pineapple debates.
+</p>
+
+</div>
+
+</section>
+
+<section class="menu-preview">
+
+<h2>Tonight's Favorites</h2>
+
+<div class="menu-item">
+<span>Truffle Burrata Pizza</span>
+<span>$28</span>
+</div>
+
+<div class="menu-item">
+<span>Wood Fired Margherita</span>
+<span>$22</span>
+</div>
+
+<div class="menu-item">
+<span>Lobster Garlic Knots</span>
+<span>$24</span>
+</div>
+
+<div class="menu-item">
+<span>Negroni (Because obviously)</span>
+<span>$16</span>
+</div>
+
+</section>
+
+<footer>
+
+<p>1524 E Olive Way, Seattle</p>
+
+<br>
+
+<p>
+Open 5PM – 11PM  
+Earlier if we're hungry. Later if you're charming.
+</p>
+
+</footer>
+
+<script>
+
+function reserve(){
+alert("Relax. The table isn't going anywhere. But the pizza might.");
+}
+
+let clicks = 0;
+
+document.body.onclick = function(){
+
+clicks++;
+
+if(clicks == 12){
+alert("If you're clicking randomly hoping for a secret menu... you're not wrong.");
+}
+
+}
+
+</script>
+
+</body>
+
+</html>
